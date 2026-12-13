@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/layout_header"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Student Name"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" /></com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="USN (unique)"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_usn" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapCharacters" /></com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" /></com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Phone (10 digits)"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="phone" /></com.google.android.material.textfield.TextInputLayout>
+                <TextView style="@style/SMS.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Department"/>
+                <Spinner android:id="@+id/sp_department" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="8dp"/>
+                <TextView style="@style/SMS.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Semester"/>
+                <Spinner android:id="@+id/sp_semester" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="8dp"/>
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Section (e.g. A)"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_section" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" /></com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/SMS.Input" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Date of Birth (tap to pick)"><com.google.android.material.textfield.TextInputEditText android:id="@+id/et_dob" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="none" android:focusable="false" android:clickable="true"/></com.google.android.material.textfield.TextInputLayout>
+            <Button android:id="@+id/btn_courses" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Select Courses"/>
+            <Button android:id="@+id/btn_save" style="@style/SMS.Button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SAVE STUDENT"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/layout_header"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <com.google.android.material.card.MaterialCardView style="@style/SMS.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+                    <TextView android:id="@+id/tv_avatar" android:layout_width="72dp" android:layout_height="72dp" android:background="@drawable/bg_circle" android:gravity="center" android:textColor="@color/white" android:textSize="24sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="@color/text_primary" android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tv_role" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/electric_blue" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tv_info" style="@style/SMS.Label" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/SMS.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                <TextView android:id="@+id/tv_details" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="6dp" android:padding="18dp" android:textColor="@color/text_primary"/>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/SMS.Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="6dp" android:padding="18dp" android:textColor="@color/text_primary"
+                    android:text="About this app\nStudent Management System v1.0\nJava OOP Laboratory Project\nJava + XML + SQLite (offline)"/>
+            </com.google.android.material.card.MaterialCardView>
+            <Button android:id="@+id/btn_logout" style="@style/SMS.Button" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="LOGOUT" app:backgroundTint="@color/danger"/>
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottom_nav" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/white" app:itemIconTint="@color/nav_color" app:itemTextColor="@color/nav_color" app:menu="@menu/bottom_nav"/>
+</LinearLayout>

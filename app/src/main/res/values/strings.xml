@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Student Management System</string>
+    <string name="demo_credentials">Demo login: admin / admin123</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <include layout="@layout/layout_header"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <com.google.android.material.card.MaterialCardView style="@style/SMS.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+                    <TextView style="@style/SMS.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Student"/>
+                    <Spinner android:id="@+id/sp_student" android:layout_width="match_parent" android:layout_height="48dp"/>
+                    <Button android:id="@+id/btn_date" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+                    <RadioGroup android:id="@+id/rg_status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:orientation="horizontal">
+                        <RadioButton android:id="@+id/rb_present" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:checked="true" android:text="Present"/>
+                        <RadioButton android:id="@+id/rb_absent" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Absent"/>
+                    </RadioGroup>
+                    <Button android:id="@+id/btn_save" style="@style/SMS.Button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SAVE ATTENDANCE"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:id="@+id/tv_percentage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:layout_marginBottom="14dp" android:textColor="@color/text_primary" android:textSize="18sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/tv_empty" style="@style/SMS.Label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No attendance records yet" android:visibility="gone"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rv_history" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>
